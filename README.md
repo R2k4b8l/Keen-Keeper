@@ -62,7 +62,6 @@ A personal relationship management app to help you maintain meaningful connectio
     - Toast notifications for interactions
     - Proper deployment with no reload errors
 
-
 ## 🛠️ Technologies Used
 
 - **Frontend Framework:** React.js 18.3.1
@@ -74,11 +73,9 @@ A personal relationship management app to help you maintain meaningful connectio
 - **Deployment:** Vercel
 - **Version Control:** Git & GitHub
 
-
 ## 🌐 Live Demo
 
-[View Live Demo](https://keen-keeper-phi-hazel.vercel.app/))
-
+[View Live Demo](https://keen-keeper-phi-hazel.vercel.app/)
 
 ## 🎨 Design
 
@@ -89,10 +86,10 @@ The application follows a modern, clean design inspired by relationship manageme
 - Status-based color coding
 - Intuitive navigation and user interactions
 
-
 ## 👨‍💻 Author
 
 **Saharia Al Mahamud**
+
 - GitHub: [@sahariaalmahamud](https://github.com/sahariaalmahamud)
 - LinkedIn: [[My LinkedIn Profile](https://www.linkedin.com/in/saharia-al-mahamud)]
 
