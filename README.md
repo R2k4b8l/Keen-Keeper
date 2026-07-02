@@ -75,7 +75,7 @@ A personal relationship management app to help you maintain meaningful connectio
 
 ## 🌐 Live Demo
 
-[View Live Demo]()
+[View Live Demo](https://keen-keeper-netlify.netlify.app/)
 
 ## 🎨 Design
 
