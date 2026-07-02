@@ -88,10 +88,9 @@ The application follows a modern, clean design inspired by relationship manageme
 
 ## 👨‍💻 Author
 
-**Saharia Al Mahamud**
+** Rakibul Hasan Reday **
 
-- GitHub: [@sahariaalmahamud](https://github.com/sahariaalmahamud)
-- LinkedIn: [[My LinkedIn Profile](https://www.linkedin.com/in/saharia-al-mahamud)]
+- GitHub:(https://github.com/R2k4b8l)
 
 ---
 
